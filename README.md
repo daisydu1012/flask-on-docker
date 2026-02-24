@@ -33,7 +33,7 @@ The demo shows:
 
 ## Project Structure
 
-
+```
 .
 ├── services/
 │ ├── web/
@@ -41,7 +41,7 @@ The demo shows:
 ├── docker-compose.yml
 ├── docker-compose.prod.yml
 └── README.md
-
+```
 
 ---
 
