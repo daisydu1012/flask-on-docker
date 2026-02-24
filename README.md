@@ -1,3 +1,4 @@
+![tests](https://github.com/daisydu1012/flask-on-docker/actions/workflows/tests.yml/badge.svg)
 # Flask on Docker
 
 A production-ready Flask application containerized with Docker and served with Gunicorn and Nginx.  
