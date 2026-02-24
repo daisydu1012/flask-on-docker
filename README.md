@@ -48,7 +48,6 @@ The demo shows:
 
 ## Build & Run (Development)
 
-```bash
 docker compose up --build
 
 App will be available at:
@@ -81,6 +80,7 @@ http://localhost:8888/media/<filename>
 Stop Containers
 ```docker compose down -v
 ```
+
 Notes
 
 .env.prod.db is excluded from version control for security
