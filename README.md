@@ -53,25 +53,34 @@ docker compose up --build
 
 App will be available at:
 
+```
 http://localhost:5001
+```
+
 Build & Run (Production)
+```
 docker compose -f docker-compose.prod.yml up -d --build
 docker compose -f docker-compose.prod.yml exec web python manage.py create_db
+```
 
 App will be available at:
-
+```
 http://localhost:8888
+```
 Upload a File
-
 Go to:
-
+```
 http://localhost:8888/upload
+```
 
 After uploading:
-
+```
 http://localhost:8888/media/<filename>
+```
+
 Stop Containers
-docker compose down -v
+```docker compose down -v
+```
 Notes
 
 .env.prod.db is excluded from version control for security
