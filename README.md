@@ -11,7 +11,7 @@ Users can upload an image through the web interface and access it through a publ
 
 ## Demo
 
-![Demo](demo.gif)
+![Demo](assets/demo.gif)
 
 The demo shows:
 
