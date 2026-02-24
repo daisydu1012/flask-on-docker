@@ -56,7 +56,7 @@ App will be available at:
 http://localhost:5001
 ```
 
-Build & Run (Production)
+Build & Run (Production):
 
 ```
 docker compose -f docker-compose.prod.yml up -d --build
@@ -82,16 +82,17 @@ After uploading:
 http://localhost:8888/media/<filename>
 ```
 
-Stop Containers
+Stop Containers:
 
 ```
 docker compose down -v
 ```
 
-Notes
 
-.env.prod.db is excluded from version control for security
+Notes:
 
-Volumes are used for persistent database, static files, and media
+.env.prod.db is excluded from version control for security.
 
-Nginx serves static and media files directly in production
+Volumes are used for persistent database, static files, and media.
+
+Nginx serves static and media files directly in production.
